@@ -8,16 +8,33 @@ from .indexers import HNSWIndexer, FAISSIndexer
 from .retrievers import DenseRetriever, SparseRetriever, HybridRetriever
 from .rerankers import IdentityReranker
 from .prompts import PromptTemplate
-from .generators import OllamaGenerator
+from .generators import OllamaGenerator, BitNetGenerator
+from .advanced_retrievers import (
+    HydeRetriever,
+    MultiQueryRetriever,
+    CrossEncoderReranker,
+    EnsembleRetriever,
+)
 
 __all__ = [
+    # Base
     "BaseComponent",
+    # Parsers
     "DoclingParser", "PDFPlumberParser",
+    # Chunkers
     "FixedChunker", "SentenceChunker", "ParentChildChunker",
+    # Embedders
     "OllamaEmbedder",
+    # Indexers
     "HNSWIndexer", "FAISSIndexer",
+    # Retrievers - Standard
     "DenseRetriever", "SparseRetriever", "HybridRetriever",
-    "IdentityReranker",
+    # Retrievers - Advanced
+    "HydeRetriever", "MultiQueryRetriever", "EnsembleRetriever",
+    # Rerankers
+    "IdentityReranker", "CrossEncoderReranker",
+    # Prompts
     "PromptTemplate",
-    "OllamaGenerator",
+    # Generators
+    "OllamaGenerator", "BitNetGenerator",
 ]

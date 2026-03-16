@@ -79,6 +79,11 @@ from .components import (
     IdentityReranker,
     PromptTemplate,
     OllamaGenerator,
+    BitNetGenerator,
+    HydeRetriever,
+    MultiQueryRetriever,
+    EnsembleRetriever,
+    CrossEncoderReranker,
 )
 
 __all__ = [
@@ -139,10 +144,16 @@ __all__ = [
     "DenseRetriever",
     "SparseRetriever",
     "HybridRetriever",
+    # Components — Advanced Retrievers
+    "HydeRetriever",
+    "MultiQueryRetriever",
+    "EnsembleRetriever",
     # Components — Rerankers
     "IdentityReranker",
+    "CrossEncoderReranker",
     # Components — Prompts
     "PromptTemplate",
     # Components — Generators
     "OllamaGenerator",
+    "BitNetGenerator",
 ]
